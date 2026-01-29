@@ -1,0 +1,66 @@
+# =====================
+# Build results
+# =====================
+bin/
+obj/
+
+# =====================
+# User-specific files
+# =====================
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =====================
+# Visual Studio
+# =====================
+.vs/
+.vscode/
+.idea/
+
+# =====================
+# Rider
+# =====================
+*.sln.iml
+
+# =====================
+# ASP.NET Core
+# =====================
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# =====================
+# Logs
+# =====================
+*.log
+logs/
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Test results
+# =====================
+TestResults/
+
+# =====================
+# NuGet
+# =====================
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# =====================
+# Publish output
+# =====================
+publish/
+wwwroot/lib/
+
+ 
