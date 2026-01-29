@@ -63,4 +63,4 @@ packages/
 publish/
 wwwroot/lib/
 
- 
+.env
